@@ -17,7 +17,7 @@ Using Grator
 * [Setup](https://github.com/geckopeb/grator/wiki/Setup)
 * [Using Grator](https://github.com/geckopeb/grator/wiki/First-time-using-Grator)
 
-**Status of the project**: At this point the project generates code for the app and modules.
+**Status of the project**: At this point the project generates code for the app and modules, provides basic functionality.
 
 ## The missing parts
 * Adding fields to the generated modules.
