@@ -12,6 +12,8 @@ Field -> (Id, name, module_id)
 * Forms, routes, messages.
 * Requires a DB ([Compatible with Slick](http://slick.typesafe.com/doc/1.0.1/introduction.html#supported-database-systems))
 
+Using Grator
+***
 * [Setup](https://github.com/geckopeb/grator/wiki/Setup)
 * [Using Grator](https://github.com/geckopeb/grator/wiki/First-time-using-Grator)
 
