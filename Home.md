@@ -6,7 +6,8 @@ I intend to make a CRUD Generator for Playframework2 (2.2.0) and Scala.
 * It uses [this play-slick plugin](https://github.com/freekh/play-slick) 
 * Code is placed in the filesystem on the given path.
 * It generates code from a Metadata DB.
-* Inmutable objects (Case clases) as Model and basic DB operations (findById, save, edit, update, delete, provided by Slick)
+* Inmutable objects (Case clases) as Model and 
+* Basic DB operations: findById, save, edit, update, delete.
 * Views provided: List, Edit, Create and Detail.
 * Forms, routes, messages.
 * Requires a DB ([Compatible with Slick](http://slick.typesafe.com/doc/1.0.1/introduction.html#supported-database-systems))
@@ -24,7 +25,6 @@ I intend to make a CRUD Generator for Playframework2 (2.2.0) and Scala.
 * Filters.
 * Tests (app and generated app)
 * Refactor the app.
-* Add a field and regenerate 
 
 ## Tradeoff: macros vs templates
 Code is generated from standard play templates, this aproach is simpler than using macros, but the generated app may not compile, even if the template does.
