@@ -1,5 +1,5 @@
 ## What is this project about?
-I'm intended to make a CRUD Generator for Playframework2 (2.2.0) and Scala.
+I intend to make a CRUD Generator for Playframework2 (2.2.0) and Scala.
 
 * Inspired by [CATO](http://www.catocrudgenerator.com/), but using PlayFramework2 features (Scala and the play template system).
 * This is a PlayFramework2/Scala/Slick app that generates PlayFramework2/Scala/Slick apps! using [this play-slick plugin](https://github.com/freekh/play-slick) **into your filesystem, at the path defined in the app**.
