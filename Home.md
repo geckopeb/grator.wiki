@@ -6,8 +6,8 @@ I intend to make a CRUD Generator for Playframework2 (2.2.0) and Scala.
 * It uses [this play-slick plugin](https://github.com/freekh/play-slick) 
 * Code is placed in the filesystem on the given path.
 * It generates code from a Metadata DB.
-* Inmutable objects (Case clases) as Model and 
-* Basic DB operations: findById, save, edit, update, delete.
+* It generates inmutable objects (Case clases) as Model.
+* It provides basic DB operations: findById, save, edit, update, delete.
 * Views provided: List, Edit, Create and Detail.
 * Forms, routes, messages.
 * Requires a DB ([Compatible with Slick](http://slick.typesafe.com/doc/1.0.1/introduction.html#supported-database-systems))
