@@ -2,11 +2,10 @@
 I intend to make a CRUD Generator for Playframework2 (2.2.0) and Scala.
 
 * It's inspired by [CATO](http://www.catocrudgenerator.com/), but uses PlayFramework2 features (Scala and the play template system instead of PHP/Smarty).
-* This is a PlayFramework2/Scala/Slick app that generates PlayFramework2/Scala/Slick apps! using [this play-slick plugin](https://github.com/freekh/play-slick) **into your filesystem, at the path defined in the app**.
-* From Metadata DB (Not from introspecting an existing DB!):
-App -> (Id, name, full_path)
-Module -> (Id, name, app_id)
-Field -> (Id, name, module_id)
+* This is a PlayFramework2/Scala/Slick app that generates PlayFramework2/Scala/Slick apps! 
+* It uses [this play-slick plugin](https://github.com/freekh/play-slick) 
+* 
+* It generates code from a Metadata DB.
 * Inmutable objects (Case clases) as Model and basic DB operations (findById, save, edit, update, delete, provided by Slick)
 * Views provided: List, Edit, Create and Detail.
 * Forms, routes, messages.
@@ -17,12 +16,12 @@ Field -> (Id, name, module_id)
 * [Setup](https://github.com/geckopeb/grator/wiki/Setup)
 * [Using Grator](https://github.com/geckopeb/grator/wiki/First-time-using-Grator)
 
-**Status of the project**: At this point the project generates code for the app and modules, provides basic functionality.
+**Status of the project**: At this point the project generates code for the app and modules, providing basic functionality.
 
-## The missing parts
+## Pending features
 * Adding fields to the generated modules.
 * Add more field types (at least those provided by Play).
-* Filters for the listview.
+* Filters.
 * Tests (app and generated app)
 * Refactor the app.
 * Add a field and regenerate 
