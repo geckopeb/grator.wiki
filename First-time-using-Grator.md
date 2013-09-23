@@ -4,7 +4,7 @@
 ![1_Apply_evolution](http://s16.postimg.org/z0qrwnvkl/1_apply_evolution.png )
 2. ListView of Application Module -> New Application
 ![2_Application_Module](http://s16.postimg.org/ebi6oi8id/2_Application_Module.png )
-3. Adding an app (/full/path/to/the/generated/app/) **the final / is mandatory!**, (A Play2 app using Scala must be in there!)
+3. Adding an app (/full/path/to/the/generated/app/) **the final / is mandatory!**, (Create a new application using Scala on that path)
 ![3_New_App](http://s16.postimg.org/ecs4hxac5/3_New_App.png )
 4. DetaillView of Application Module, -> Modules
 ![4_App_Details](http://s16.postimg.org/hoqfb8239/4_App_Details.png )
