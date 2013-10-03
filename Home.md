@@ -17,10 +17,9 @@ I intend to make a CRUD Generator for Playframework2 (2.2.0) and Scala.
 * [Setup](https://github.com/geckopeb/grator/wiki/Setup)
 * [Using Grator](https://github.com/geckopeb/grator/wiki/First-time-using-Grator)
 
-**Status of the project**: At this point the project generates code for the app and modules, providing basic functionality.
+**Status of the project**: At this point the project generates code for the app, modules and fields, providing basic functionality.
 
 ## Pending features
-* Adding fields to the generated modules. **work in progress**
 * Add more field types (at least those provided by Play).
 * Relationships.
 * Filters.
