@@ -22,6 +22,7 @@ I intend to make a CRUD Generator for Playframework2 (2.2.0) and Scala.
 ## Pending features
 * Adding fields to the generated modules. **work in progress**
 * Add more field types (at least those provided by Play).
+* Relationships.
 * Filters.
 * Tests (app and generated app)
 * Refactor the app.
