@@ -25,7 +25,7 @@ I intend to make a CRUD Generator for Playframework2 (2.2.0) and Scala.
 * Relationships.
 * Filters.
 * Tests (app and generated app)
-* Custom Actions, Row and List level.
+* Custom actions for detail and list view.
 * Refactor the app.
 
 ## Tradeoff: macros vs templates
