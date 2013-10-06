@@ -9,7 +9,7 @@ I intend to make a CRUD Generator for Playframework2 (2.2.0) and Scala.
 * It generates inmutable objects (Case clases) as Model.
 * It provides basic DB operations: findById, save, edit, update, delete.
 * Views provided: List, Edit, Create and Detail.
-* Fields supported: String, Int, Boolean, Id[Long].
+* Fields supported: String, Int, Boolean, Id[Long], RelatedField(1toN Relationship).
 * Forms, routes, messages.
 * Requires a DB ([Compatible with Slick](http://slick.typesafe.com/doc/1.0.1/introduction.html#supported-database-systems))
 
