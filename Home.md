@@ -27,7 +27,6 @@ I intend to make a CRUD Generator for Playframework2 (2.2.0) and Scala.
 * Filters.
 * Tests (app and generated app)
 * Custom actions for detail and list view.
-* Refactor the app.
 
 ## Tradeoff: macros vs templates
 Code is generated from standard play templates, this aproach is simpler than using macros, but the generated app may not compile, even if the template does.
