@@ -31,4 +31,7 @@ I intend to make a CRUD Generator for Playframework2 (2.2.0) and Scala.
 ## Tradeoff: macros vs templates
 Code is generated from standard play templates, this aproach is simpler than using macros, but the generated app may not compile, even if the template does.
 
+## Roadmap
+[Roadmap](https://github.com/geckopeb/grator/wiki/Roadmap)
+
 
