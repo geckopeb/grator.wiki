@@ -1,7 +1,7 @@
 # Regeneration Issue
 How to regenerate without loosing previous changes:
 ### Routes:
-grator will generate two route files:
+Grator will generate two route files:
 * conf/routes -> generated once
 * grator/conf/grator.routes -> overwrite on regeneration
 
