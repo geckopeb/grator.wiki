@@ -11,8 +11,14 @@ grator will generate two route files:
 
 Status: **working on develop branch**
 
-### Models
+### Controllers
+Two files per module:
+* grator/app/controllers/ModuleController.scala -> generated once, inherits from BaseModuleController
+* grator/app/controllers/SomeFolder/BaseModuleController.scala -> overwrite on regeneration
 
 ### Views
+Two files per view: edit, detail, list
+* detail(row) -> generated once, calls baseDetail
+* baseDetail(row) -> overwrite on regeneration
 
-### Controllers
+### Models
