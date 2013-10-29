@@ -1,6 +1,4 @@
-# Grator Roadmap
-
-## Regeneration Issue
+# Regeneration Issue
 How to regenerate without loosing previous changes:
 ### Routes:
 grator will generate two route files:
