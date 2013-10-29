@@ -21,8 +21,8 @@ Two files per view: edit, detail, list
 
 ### Models: each module has a case class ModuleRow.
 #### 1st aproach:
-* ModuleRowTrait -> overwite on regeneration
-* ModuleRow -> generated once, extends ModuleRowTrait
+* ModuleRowTrait -> generated once
+* ModuleRow -> overwite on regeneration, extends ModuleRowTrait
 
 #### 2nd aproach:
 * Single ModuleRow file.
