@@ -8,6 +8,7 @@ grator will generate two route files:
 * grator/conf/grator.routes -> overwrite on regeneration
 
 [Working with subprojects](http://www.playframework.com/documentation/2.2.x/SBTSubProjects)
+
 Status: **working on develop branch**
 
 ### Models
