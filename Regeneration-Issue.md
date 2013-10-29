@@ -19,4 +19,10 @@ Two files per view: edit, detail, list
 * detail(row) -> generated once, calls baseDetail
 * baseDetail(row) -> overwrite on regeneration
 
-### Models
+### Models: each module has a case class ModuleRow.
+1. 1st aproach:
+* ModuleRowTrait -> overwite on regeneration
+* ModuleRow -> generated once, extends ModuleRowTrait
+2. 2nd aproach:
+* Single ModuleRow file.
+* On manual updates merge with [CodeMirror](http://codemirror.net/demo/merge.html)
