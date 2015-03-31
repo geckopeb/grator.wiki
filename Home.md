@@ -10,7 +10,7 @@ I intend to make a CRUD Generator for Playframework2 (2.3.8) and Scala.
 * Views provided: List, Edit, Create and Detail.
 * Fields supported: String, Int, Boolean, Id[Long], RelatedField(1toN Relationship).
 * Forms, routes, messages.
-* Requires a DB ([Compatible with Slick](http://slick.typesafe.com/doc/1.0.1/introduction.html#supported-database-systems))
+* Requires a DB ([Compatible with Slick](http://slick.typesafe.com/doc/2.1.0/introduction.html#supported-database-systems))
 
 ## Using Grator
 ***
