@@ -1,8 +1,8 @@
 ## What is this project about?
-I intend to make a CRUD Generator for Playframework2 (2.3.8) and Scala.
+I intend to make a CRUD Generator for Playframework2 (2.4.x) and Scala.
 
-* This is a PlayFramework2/Scala/Slick app that generates PlayFramework2/Scala/Slick apps! 
-* It uses [this play-slick plugin](https://github.com/freekh/play-slick) 
+* This is a PlayFramework2/Scala/Slick app that generates PlayFramework2.4.x/Scala/Slick apps! 
+* It uses [this play-slick plugin](https://github.com/playframework/play-slick) 
 * Code is placed in the filesystem on the given path.
 * It generates code from a Metadata DB.
 * It generates inmutable objects (Case clases) as Model.
@@ -10,7 +10,7 @@ I intend to make a CRUD Generator for Playframework2 (2.3.8) and Scala.
 * Views provided: List, Edit, Create and Detail.
 * Fields supported: String, Int, Boolean, Id[Long], RelatedField(1toN Relationship).
 * Forms, routes, messages.
-* Requires a DB ([Compatible with Slick](http://slick.typesafe.com/doc/2.1.0/introduction.html#supported-database-systems))
+* Requires a DB ([Compatible with Slick](http://slick.typesafe.com/doc/3.0.0/supported-databases.html))
 
 ## Using Grator
 ***
@@ -22,7 +22,6 @@ I intend to make a CRUD Generator for Playframework2 (2.3.8) and Scala.
 ## Pending features
 * Form validations.
 * Add more field types.
-* Relationships.
 * Filters.
 * Tests (app and generated app)
 * Custom actions for detail and list view.
