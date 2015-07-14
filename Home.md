@@ -1,7 +1,7 @@
 ## What is this project about?
 I intend to make a CRUD Generator for Playframework2 (2.4.x) and Scala.
 
-* This is a PlayFramework2/Scala/Slick app that generates PlayFramework2.4.x/Scala/Slick apps! 
+* This is a PlayFramework2/Scala/Slick app that generates PlayFramework2.4.x/Scala/Slick3.0 apps! 
 * It uses [this play-slick plugin](https://github.com/playframework/play-slick) 
 * Code is placed in the filesystem on the given path.
 * It generates code from a Metadata DB.
